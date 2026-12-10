@@ -1,0 +1,14 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+
+# Web dependencies
+node_modules/
+
+# macOS
+.DS_Store

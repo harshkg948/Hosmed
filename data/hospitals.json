@@ -1,0 +1,152 @@
+[
+  {
+    "hospital_id": "HOSP_A",
+    "name": "South Metro Trauma & Critical Care",
+    "zone": "Zone-South",
+    "locality_risk_index": 0.88,
+    "safety_buffer_days": 5,
+    "transit_minutes": {
+      "HOSP_A": 0,
+      "HOSP_B": 18,
+      "HOSP_C": 25,
+      "HOSP_D": 42,
+      "HOSP_E": 65,
+      "HOSP_F": 35
+    },
+    "medicine_usage": {
+      "MED_X": {
+        "medicine_name": "Medicine X (Platelet Enhancer IV)",
+        "last_7d_usage": [3, 4, 5, 7, 9, 12, 14]
+      },
+      "MED_Y": {
+        "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+        "last_7d_usage": [2, 2, 2, 3, 3, 4, 4]
+      }
+    }
+  },
+  {
+    "hospital_id": "HOSP_B",
+    "name": "South District General Hospital",
+    "zone": "Zone-South",
+    "locality_risk_index": 0.42,
+    "safety_buffer_days": 5,
+    "transit_minutes": {
+      "HOSP_A": 18,
+      "HOSP_B": 0,
+      "HOSP_C": 22,
+      "HOSP_D": 48,
+      "HOSP_E": 70,
+      "HOSP_F": 40
+    },
+    "medicine_usage": {
+      "MED_X": {
+        "medicine_name": "Medicine X (Platelet Enhancer IV)",
+        "last_7d_usage": [5, 5, 5, 5, 5, 5, 5]
+      },
+      "MED_Y": {
+        "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+        "last_7d_usage": [1, 1, 1, 1, 1, 1, 1]
+      }
+    }
+  },
+  {
+    "hospital_id": "HOSP_C",
+    "name": "Central Civic Medical Institute",
+    "zone": "Zone-Central",
+    "locality_risk_index": 0.35,
+    "safety_buffer_days": 5,
+    "transit_minutes": {
+      "HOSP_A": 25,
+      "HOSP_B": 22,
+      "HOSP_C": 0,
+      "HOSP_D": 28,
+      "HOSP_E": 45,
+      "HOSP_F": 24
+    },
+    "medicine_usage": {
+      "MED_X": {
+        "medicine_name": "Medicine X (Platelet Enhancer IV)",
+        "last_7d_usage": [4, 4, 4, 4, 4, 4, 4]
+      },
+      "MED_Y": {
+        "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+        "last_7d_usage": [3, 3, 3, 3, 3, 3, 3]
+      }
+    }
+  },
+  {
+    "hospital_id": "HOSP_D",
+    "name": "North Valley Community Hospital",
+    "zone": "Zone-North",
+    "locality_risk_index": 0.31,
+    "safety_buffer_days": 5,
+    "transit_minutes": {
+      "HOSP_A": 42,
+      "HOSP_B": 48,
+      "HOSP_C": 28,
+      "HOSP_D": 0,
+      "HOSP_E": 50,
+      "HOSP_F": 38
+    },
+    "medicine_usage": {
+      "MED_X": {
+        "medicine_name": "Medicine X (Platelet Enhancer IV)",
+        "last_7d_usage": [4, 4, 4, 4, 4, 4, 4]
+      },
+      "MED_Y": {
+        "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+        "last_7d_usage": [4, 4, 4, 4, 4, 4, 4]
+      }
+    }
+  },
+  {
+    "hospital_id": "HOSP_E",
+    "name": "East Horizon Regional Hub",
+    "zone": "Zone-East",
+    "locality_risk_index": 0.22,
+    "safety_buffer_days": 5,
+    "transit_minutes": {
+      "HOSP_A": 65,
+      "HOSP_B": 70,
+      "HOSP_C": 45,
+      "HOSP_D": 50,
+      "HOSP_E": 0,
+      "HOSP_F": 75
+    },
+    "medicine_usage": {
+      "MED_X": {
+        "medicine_name": "Medicine X (Platelet Enhancer IV)",
+        "last_7d_usage": [4, 4, 4, 4, 4, 4, 4]
+      },
+      "MED_Y": {
+        "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+        "last_7d_usage": [3, 3, 3, 3, 3, 3, 3]
+      }
+    }
+  },
+  {
+    "hospital_id": "HOSP_F",
+    "name": "West End Emergency Clinic",
+    "zone": "Zone-West",
+    "locality_risk_index": 0.68,
+    "safety_buffer_days": 5,
+    "transit_minutes": {
+      "HOSP_A": 35,
+      "HOSP_B": 40,
+      "HOSP_C": 24,
+      "HOSP_D": 38,
+      "HOSP_E": 75,
+      "HOSP_F": 0
+    },
+    "medicine_usage": {
+      "MED_X": {
+        "medicine_name": "Medicine X (Platelet Enhancer IV)",
+        "last_7d_usage": [3, 3, 4, 4, 5, 5, 6]
+      },
+      "MED_Y": {
+        "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+        "last_7d_usage": [1, 1, 1, 2, 2, 2, 2]
+      }
+    }
+  }
+]

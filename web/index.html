@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hosmed — Clinical Supply-Chain Command</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">H+</div>
+      <div>
+        <h1>Hosmed</h1>
+        <p class="subtitle">Clinical Supply-Chain Intelligence &amp; Guardrail Command</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="med-tabs" role="tablist" aria-label="Medicine Selector">
+        <button class="med-tab active" data-med="MED_X" type="button">
+          <span class="med-code">MED-X</span>
+          <span class="med-label">Platelet Enhancer IV</span>
+        </button>
+        <button class="med-tab" data-med="MED_Y" type="button">
+          <span class="med-code">MED-Y</span>
+          <span class="med-label">Dengue NS1 Rapid Kit</span>
+        </button>
+      </div>
+      <button class="btn btn-spike active" id="btn-toggle-spike" type="button">
+        Simulate Outbreak Spike
+      </button>
+      <button class="btn btn-secondary" id="btn-reset-demo" type="button">
+        Reset Simulation
+      </button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="kpi-grid" id="kpi-grid" aria-label="Key Metrics"></section>
+
+    <div class="command-grid">
+      <!-- Left Panel (60%): Zone-Point Topology + Facility Safety Runway Table -->
+      <div class="panel-left">
+        <section class="card topology-card">
+          <div class="card-header">
+            <div>
+              <h2>Zone-Point Network Topology</h2>
+              <p class="card-desc">Click any node for batch breakdown. Dashed arcs show FEFO transit &amp; units.</p>
+            </div>
+            <span class="legend">
+              <span class="legend-item"><i class="dot dot-crit"></i>Critical (&lt;24h)</span>
+              <span class="legend-item"><i class="dot dot-warn"></i>Buffer-Locked</span>
+              <span class="legend-item"><i class="dot dot-ok"></i>Healthy (&ge;5d)</span>
+            </span>
+          </div>
+
+          <div class="topology-wrap">
+            <svg id="topology-map" viewBox="0 0 680 230" role="img" aria-label="Zone-Point Network Topology"></svg>
+          </div>
+
+          <div id="topology-inspector" class="topology-inspector">
+            Click any hospital node above to highlight its batch breakdown and safety buffer lock.
+          </div>
+        </section>
+
+        <section class="card table-card">
+          <div class="card-header">
+            <div>
+              <h2>Facility Safety Runway Table</h2>
+              <p class="card-desc">Before &rarr; After runway bars relative to each hospital's vertical <strong>5.0d</strong> safety buffer.</p>
+            </div>
+            <span class="buffer-key">Threshold = 5.0d</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Facility</th>
+                  <th>Burn / Day</th>
+                  <th>Stock</th>
+                  <th>Before &rarr; After Runway</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="hospital-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Panel (40%): Agent Intelligence & Sticky-Footer HITL Voucher -->
+      <aside class="panel-right">
+        <section class="card voucher-sheet" id="voucher-sheet">
+          <div class="voucher-top">
+            <div>
+              <span class="voucher-kicker">Antigravity Decision Intelligence</span>
+              <h2 id="voucher-title">Transfer Proposal Voucher</h2>
+              <div class="voucher-id-row" id="voucher-id-row"></div>
+            </div>
+            <div id="voucher-stamp" class="stamp stamp-pending">PENDING HITL</div>
+          </div>
+
+          <div class="voucher-scroll-body">
+            <div class="voucher-section">
+              <div class="section-label">Split Donor-to-Receiver Allocation</div>
+              <div id="transfer-list" class="transfer-list"></div>
+            </div>
+
+            <div class="voucher-section">
+              <div class="section-label">Guardrail Audit Trail</div>
+              <div id="agent-justification" class="audit-trail"></div>
+              <div id="tool-trace-strip" class="tool-trace-strip"></div>
+            </div>
+
+            <div id="clearance-banner"></div>
+            <div id="audit-log-wrap" class="audit-log-wrap"></div>
+
+            <details class="probe-drawer">
+              <summary class="probe-summary">
+                <span>Guardrail Edge-Case Simulator</span>
+                <span id="eval-status-badge" class="badge badge-approved">Approved</span>
+              </summary>
+              <div class="probe-body">
+                <div class="sim-presets">
+                  <button class="btn btn-secondary" id="btn-reset-plan" type="button">Optimal Plan</button>
+                  <button class="btn btn-danger-outline" id="btn-test-hosp-d" type="button">Probe HOSP_D Buffer</button>
+                  <button class="btn btn-danger-outline" id="btn-test-expiry-trap" type="button">Probe Expiry Trap (40u MED-Y)</button>
+                </div>
+                <form id="custom-eval-form" class="custom-form">
+                  <select id="sim-batch" aria-label="Donor Batch"></select>
+                  <select id="sim-receiver" aria-label="Receiver Hospital"></select>
+                  <input id="sim-units" type="number" min="1" max="200" value="10" required aria-label="Units" />
+                  <button class="btn btn-primary" type="submit">Check</button>
+                </form>
+                <div id="eval-output" class="eval-output"></div>
+              </div>
+            </details>
+          </div>
+
+          <div class="voucher-footer">
+            <button class="btn btn-primary btn-approve" id="btn-approve-execute" type="button">
+              Approve &amp; Execute Transfer
+            </button>
+            <span id="voucher-action-note" class="action-note"></span>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

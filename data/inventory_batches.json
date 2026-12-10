@@ -1,0 +1,114 @@
+[
+  {
+    "batch_id": "BATCH_A_X1",
+    "hospital_id": "HOSP_A",
+    "medicine_id": "MED_X",
+    "medicine_name": "Medicine X (Platelet Enhancer IV)",
+    "units": 12,
+    "expiry_days_remaining": 45
+  },
+  {
+    "batch_id": "BATCH_B_X1",
+    "hospital_id": "HOSP_B",
+    "medicine_id": "MED_X",
+    "medicine_name": "Medicine X (Platelet Enhancer IV)",
+    "units": 40,
+    "expiry_days_remaining": 6
+  },
+  {
+    "batch_id": "BATCH_B_X2",
+    "hospital_id": "HOSP_B",
+    "medicine_id": "MED_X",
+    "medicine_name": "Medicine X (Platelet Enhancer IV)",
+    "units": 35,
+    "expiry_days_remaining": 90
+  },
+  {
+    "batch_id": "BATCH_C_X1",
+    "hospital_id": "HOSP_C",
+    "medicine_id": "MED_X",
+    "medicine_name": "Medicine X (Platelet Enhancer IV)",
+    "units": 55,
+    "expiry_days_remaining": 60
+  },
+  {
+    "batch_id": "BATCH_D_X1",
+    "hospital_id": "HOSP_D",
+    "medicine_id": "MED_X",
+    "medicine_name": "Medicine X (Platelet Enhancer IV)",
+    "units": 22,
+    "expiry_days_remaining": 45
+  },
+  {
+    "batch_id": "BATCH_E_X1",
+    "hospital_id": "HOSP_E",
+    "medicine_id": "MED_X",
+    "medicine_name": "Medicine X (Platelet Enhancer IV)",
+    "units": 120,
+    "expiry_days_remaining": 120
+  },
+  {
+    "batch_id": "BATCH_F_X1",
+    "hospital_id": "HOSP_F",
+    "medicine_id": "MED_X",
+    "medicine_name": "Medicine X (Platelet Enhancer IV)",
+    "units": 18,
+    "expiry_days_remaining": 50
+  },
+  {
+    "batch_id": "BATCH_A_Y1",
+    "hospital_id": "HOSP_A",
+    "medicine_id": "MED_Y",
+    "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+    "units": 3,
+    "expiry_days_remaining": 40
+  },
+  {
+    "batch_id": "BATCH_B_Y1",
+    "hospital_id": "HOSP_B",
+    "medicine_id": "MED_Y",
+    "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+    "units": 40,
+    "expiry_days_remaining": 6
+  },
+  {
+    "batch_id": "BATCH_B_Y2",
+    "hospital_id": "HOSP_B",
+    "medicine_id": "MED_Y",
+    "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+    "units": 35,
+    "expiry_days_remaining": 90
+  },
+  {
+    "batch_id": "BATCH_C_Y1",
+    "hospital_id": "HOSP_C",
+    "medicine_id": "MED_Y",
+    "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+    "units": 55,
+    "expiry_days_remaining": 60
+  },
+  {
+    "batch_id": "BATCH_D_Y1",
+    "hospital_id": "HOSP_D",
+    "medicine_id": "MED_Y",
+    "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+    "units": 20,
+    "expiry_days_remaining": 45
+  },
+  {
+    "batch_id": "BATCH_E_Y1",
+    "hospital_id": "HOSP_E",
+    "medicine_id": "MED_Y",
+    "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+    "units": 120,
+    "expiry_days_remaining": 120
+  },
+  {
+    "batch_id": "BATCH_F_Y1",
+    "hospital_id": "HOSP_F",
+    "medicine_id": "MED_Y",
+    "medicine_name": "Medicine Y (Dengue NS1 Rapid Kit)",
+    "units": 4,
+    "expiry_days_remaining": 50
+  }
+]
